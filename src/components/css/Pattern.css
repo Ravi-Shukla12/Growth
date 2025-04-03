@@ -1,0 +1,61 @@
+.pattern-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: -1;
+  background-color: #111111;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(50px, 45px));
+  grid-auto-rows: 230px;
+  gap: 15px;
+  padding: 0px;
+  overflow: hidden;
+}
+
+.pattern-overlay {
+  width: 55px;
+  height: 220px;
+  background-color: rgba(30, 30, 30, 0.8);
+}
+
+/* Even numbered rectangles */
+.pattern-overlay:nth-child(odd) {
+  border-top-left-radius: 60px;
+  border-bottom-right-radius: 60px;
+}
+
+/* Odd numbered rectangles - opposite corners */
+.pattern-overlay:nth-child(even) {
+  border-top-right-radius: 60px;
+  border-bottom-left-radius: 60px;
+}
+
+/* Top overlay */
+.pattern-container::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 55vh;
+  background: radial-gradient(
+    ellipse at center 40%,
+    transparent 30%,
+    rgb(0, 0, 0) 60% 10%
+  );
+  pointer-events: none;
+}
+
+/* Bottom overlay */
+.pattern-container::before {
+  content: '';
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 45vh;
+  background: black;
+  pointer-events: none;
+}

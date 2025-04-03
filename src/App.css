@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap');
+
+:root{
+  --Unbounded : "Unbounded" , cursive;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+main {
+  padding-top: 0px;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+section {
+  min-height: 100vh;
+  padding: 4rem 0;
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(0px);
+}
+
+/* Add these section background colors */
+.home {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.about {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.services {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.case-studies {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.testimonials {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.contact {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* .navbar {
+  position: fixed;
+  padding: 1rem;
+  backdrop-filter: blur(0px);
+  color: white;
+  background: none!important;
+} */
+
+/* Container for better content organization */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+  color: #ffffff;
+}
