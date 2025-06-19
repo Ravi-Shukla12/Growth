@@ -1,0 +1,27 @@
+{
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact"
+  },
+  "emmet.triggerExpansionOnTab": true,
+  "emmet.showSuggestionsAsSnippets": true,
+  "emmet.showExpandedAbbreviation": "always",
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact"
+  },
+  "emmet.variables": {
+    "lang": "en"
+  },
+  "emmet.optimizeStylesheetParsing": true,
+  "emmet.extensionsPath": [
+    ""
+  ],
+  "emmet.profile": {
+    "javascript": {
+      "tag_case": "lower",
+      "attr_case": "lower",
+      "attr_quotes": "double"
+    }
+  }
+} 

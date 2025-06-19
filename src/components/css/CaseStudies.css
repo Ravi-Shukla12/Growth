@@ -1,110 +1,253 @@
 .case-studies {
   padding: 4rem 2rem;
   background-color: #ffffff;
+  height: fit-content;
+  overflow: hidden;
+  position: relative;
 }
-
-.case-studies-container {
-  max-width: 1200px;
+.case-studies .head{
+  margin-top: 40px;
+  margin-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+}
+.case-studies h3{
+  font-family: var(--Unbounded);
+  font-size: 40px;
+  font-weight: 400;
+  margin-left: 20px;
+  color: white;
+  text-transform: capitalize;
+}
+.case-studies h2{
+  font-size: 11px;
+  text-transform: uppercase;
+  background: rgb(255, 251, 252, 0.1);
+  padding: 7px 12px;
+  border-radius: 50px;
+  color: rgb(57, 239, 131);
+  font-family: sans-serif;
+  font-weight: 600;
+}
+.case-studio-container {
   margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
 }
 
-.case-studies-title {
-  text-align: center;
-  font-size: 2.5rem;
-  margin-bottom: 1rem;
-  color: #333;
+.case-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
 }
 
-.case-studies-subtitle {
-  text-align: center;
-  color: #666;
-  margin-bottom: 3rem;
-  font-size: 1.1rem;
+.case-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  margin-bottom: -120px;
+  position: relative;
 }
 
-.cases-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-  gap: 2rem;
+.case-row:nth-child(1) {
+  z-index: 1;
+}
+
+.case-row:nth-child(2) {
+  z-index: 2;
+}
+
+.case-row:nth-child(3) {
+  z-index: 3;
+}
+
+.case-card-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  position: relative;
+  z-index: 1;
+  transition: z-index 0s;
+  cursor: none;
+}
+
+.case-card-wrapper:hover {
+  z-index: 5;
+}
+
+.right-card-wrapper {
+  margin-top: 160px;
+  position: relative;
+  z-index: 0;
+  transition: z-index 0s;
+  cursor: none;
+}
+
+.right-card-wrapper:hover {
+  z-index: 5;
 }
 
 .case-card {
-  background: #fff;
-  border-radius: 8px;
+  background-color: #1a1a1a;
+  border-radius: 50px;
   overflow: hidden;
-  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  height: 100%;
+  cursor: none;
 }
 
-.case-card:hover {
-  transform: translateY(-5px);
-}
-
-.case-image {
+.case-image-card {
   width: 100%;
-  height: 250px;
+  height: 600px;
   overflow: hidden;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  position: relative;
 }
 
-.case-image img {
+.case-image-card img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 0.5s ease;
 }
 
-.case-content {
-  padding: 1.5rem;
+.case-card:hover .case-image-card img {
+  transform: scale(1.1);
+}
+
+.case-text-card {
+  background-color: #1a1a1a;
+  border-radius: 30px;
+  padding: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 2;
+  cursor: none;
 }
 
 .case-category {
   display: inline-block;
-  padding: 0.3rem 0.8rem;
-  background-color: #e3f2fd;
-  color: #1976d2;
+  background-color: rgba(57, 239, 131, 0.2);
+  color: rgb(57, 239, 131);
+  padding: 5px 12px;
   border-radius: 20px;
-  font-size: 0.9rem;
-  margin-bottom: 1rem;
+  font-size: 12px;
+  margin-bottom: 10px;
 }
 
-.case-content h3 {
-  font-size: 1.5rem;
-  color: #333;
-  margin-bottom: 0.8rem;
+.case-title {
+  font-family: var(--Unbounded);
+  font-size: 24px;
+  margin-bottom: 0;
+  color: white;
 }
 
-.case-content p {
-  color: #666;
+.case-description {
+  color: #a0a0a0;
   line-height: 1.6;
-  margin-bottom: 1rem;
+  margin-bottom: 20px;
+  flex: 1;
 }
 
 .case-results {
-  padding: 1rem 0;
-  border-top: 1px solid #eee;
-  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
 }
 
-.case-btn {
-  display: inline-block;
-  padding: 0.8rem 1.5rem;
-  background-color: #3498db;
-  color: white;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-  transition: background-color 0.3s;
+.results-label {
+  font-weight: 600;
+  color: rgb(57, 239, 131);
 }
 
-.case-btn:hover {
-  background-color: #2980b9;
+.results-value {
+  color: #a0a0a0;
+}
+
+.custom-cursor {
+  width: 80px;
+  height: 80px;
+  background-color: rgb(57, 239, 131);
+  color: #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  position: absolute;
+  pointer-events: none;
+  z-index: 99999;
+  transform: translate(-50%, -50%);
+  transition: opacity 0.2s ease;
+  will-change: transform, opacity;
+  mix-blend-mode: normal;
+}
+
+.custom-cursor.active {
+  opacity: 1;
+}
+
+.custom-cursor:not(.active) {
+  opacity: 0;
 }
 
 @media (max-width: 768px) {
-  .cases-grid {
-    grid-template-columns: 1fr;
+  .case-rows {
+    gap: 40px;
+  }
+
+  .case-row {
+    flex-direction: column;
+    margin-bottom: 0;
   }
   
-  .case-studies {
-    padding: 2rem 1rem;
+  .right-card-wrapper {
+    margin-top: 20px;
   }
-} 
+}
+
+.card-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  position: relative;
+  will-change: transform;
+  transition: transform 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transform-style: preserve-3d;
+  transform: translateZ(0);
+}
+
+/* Ensure cursor doesn't get affected by parallax */
+.case-card-wrapper, .right-card-wrapper {
+  cursor: none;
+  position: relative;
+  z-index: 1;
+  transition: z-index 0s, transform 0.5s ease;
+  will-change: transform;
+}
+
+.case-card-wrapper:hover, .right-card-wrapper:hover {
+  z-index: 5;
+  transform: translateY(-10px);
+}
+
+/* Fix cursor position calculation */
+#case-studies {
+  position: relative;
+  overflow: visible;
+}

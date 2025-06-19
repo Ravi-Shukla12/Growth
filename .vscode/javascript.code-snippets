@@ -1,0 +1,106 @@
+{
+  "Switch Statement": {
+    "prefix": "switch",
+    "body": [
+      "switch (${1:expression}) {",
+      "  case ${2:value}:",
+      "    $3",
+      "    break;",
+      "  default:",
+      "    $4",
+      "}"
+    ],
+    "description": "Switch statement"
+  },
+  "Case Statement": {
+    "prefix": "case",
+    "body": [
+      "case ${1:value}:",
+      "  $2",
+      "  break;"
+    ],
+    "description": "Case statement"
+  },
+  "If Statement": {
+    "prefix": "if",
+    "body": [
+      "if (${1:condition}) {",
+      "  $2",
+      "}"
+    ],
+    "description": "If statement"
+  },
+  "Else Statement": {
+    "prefix": "else",
+    "body": [
+      "else {",
+      "  $1",
+      "}"
+    ],
+    "description": "Else statement"
+  },
+  "For Loop": {
+    "prefix": "for",
+    "body": [
+      "for (let ${1:i} = 0; ${1:i} < ${2:array}.length; ${1:i}++) {",
+      "  $3",
+      "}"
+    ],
+    "description": "For loop"
+  },
+  "ForEach Loop": {
+    "prefix": "forEach",
+    "body": [
+      "${1:array}.forEach((${2:item}) => {",
+      "  $3",
+      "});"
+    ],
+    "description": "ForEach loop"
+  },
+  "Map Function": {
+    "prefix": "map",
+    "body": [
+      "${1:array}.map((${2:item}) => {",
+      "  return $3;",
+      "})"
+    ],
+    "description": "Map function"
+  },
+  "React Component": {
+    "prefix": "rcomp",
+    "body": [
+      "import React from 'react';",
+      "",
+      "const ${1:ComponentName} = () => {",
+      "  return (",
+      "    <div>",
+      "      $2",
+      "    </div>",
+      "  );",
+      "};",
+      "",
+      "export default ${1:ComponentName};"
+    ],
+    "description": "React functional component"
+  },
+  "React UseEffect": {
+    "prefix": "useEffect",
+    "body": [
+      "useEffect(() => {",
+      "  $1",
+      "  ",
+      "  return () => {",
+      "    $2",
+      "  };",
+      "}, [${3:dependencies}]);"
+    ],
+    "description": "React useEffect hook"
+  },
+  "React UseState": {
+    "prefix": "useState",
+    "body": [
+      "const [${1:state}, set${1:State}] = useState(${2:initialState});"
+    ],
+    "description": "React useState hook"
+  }
+} 
